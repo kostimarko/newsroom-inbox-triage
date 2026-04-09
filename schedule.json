@@ -1,0 +1,12 @@
+{
+  "name": "newsroom-inbox-triage",
+  "description": "Hourly newsroom inbox triage — classifies Gmail, applies Urgent label, posts Slack digest",
+  "schedule": "0 * * * *",
+  "prompt_file": "prompt.md",
+  "env": {
+    "SLACK_WEBHOOK_URL": "YOUR_SLACK_WEBHOOK_URL"
+  },
+  "mcps": [
+    "gmail"
+  ]
+}
